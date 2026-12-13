@@ -1,0 +1,42 @@
+{
+  "bcvRate": 48.5,
+  "level6Enabled": true,
+  "selectedStoreId": "store-lara",
+  "stores": [
+    {
+      "id": "store-lara",
+      "name": "Nuovocell Av. Lara",
+      "location": "Av. Lara con Branger, Valencia",
+      "whatsapp": "584120000000"
+    },
+    {
+      "id": "store-baruto",
+      "name": "Nuovocell Baruto",
+      "location": "Caracas",
+      "whatsapp": "584120000001"
+    }
+  ],
+  "products": [
+    {
+      "id": "p1",
+      "category": "smartphones",
+      "name": "iPhone 15 Pro Max",
+      "subtitle": "256 GB · Titanio Natural",
+      "price": 899.99
+    },
+    {
+      "id": "p2",
+      "category": "smartphones",
+      "name": "Galaxy S24 Ultra",
+      "subtitle": "512 GB · S-Pen Incluido",
+      "price": 1149
+    },
+    {
+      "id": "p3",
+      "category": "audio",
+      "name": "Nuovocell Buds Pro",
+      "subtitle": "Cancelación activa de ruido",
+      "price": 45
+    }
+  ]
+}
